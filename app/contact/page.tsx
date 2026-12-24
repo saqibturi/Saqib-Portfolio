@@ -10,7 +10,7 @@ export default async function Contact() {
   return (
     <section className="container page-section contact-page">
       <div>
-        <p className="eyebrow">Contact</p>
+        <p className="eyebrow">LET’S CONNECT</p>
         <h1>
           Good things start
           <br />
