@@ -1346,3 +1346,8 @@ p {
   .hero h1.hero-name { font-size: clamp(3.2rem, 6.8vw, 4.5rem); }
   .hero .hero-description { font-size: clamp(0.9rem, 1.15vw, 1.05rem); line-height: 1.45; margin-bottom: 18px; }
 }
+
+@media (min-width: 761px) {
+  .hero { height: calc(100svh - 94px); min-height: 0; padding-block: 0; }
+  .hero-portrait { min-height: 0; }
+}
