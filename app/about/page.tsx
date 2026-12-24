@@ -11,7 +11,7 @@ export default async function About() {
     <>
       <section className="container page-section about-page">
         <div>
-          <p className="eyebrow">About Saqib</p>
+          <p className="eyebrow">BEHIND THE WORK</p>
           <h1>
             Hi, I’m <span className="headline-accent">Saqib.</span>
           </h1>
