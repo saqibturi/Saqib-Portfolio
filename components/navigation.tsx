@@ -33,20 +33,15 @@ export function Navigation({ name }: { name: string }) {
   return (
     <header className="site-header">
       <div className="container nav-inner">
-        <Link href="/" className="wordmark" aria-label={`${name} home`}>
+        <Link href="/" className="wordmark" aria-label={name + " home"}>
           <Image
             src="/logo.png"
-            alt={`${name} logo`}
+            alt={name + " logo"}
             width={172}
             height={54}
             priority
-            sizes="(max-width: 760px) 180px, 280px"
-            style={{
-              width: "clamp(180px, 24vw, 280px)",
-              height: "auto",
-              display: "block",
-              objectFit: "contain",
-            }}
+            sizes="(max-width: 760px) 144px, 190px"
+            style={{ width: "clamp(132px, 15vw, 184px)", height: "auto", display: "block", objectFit: "contain" }}
           />
         </Link>
         <button ref={button} className="icon-button mobile-toggle" aria-label={open ? "Close navigation" : "Open navigation"} aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
