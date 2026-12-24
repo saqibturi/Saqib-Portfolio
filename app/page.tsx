@@ -13,8 +13,13 @@ export default async function Home() {
     <div className="hero-stage">
       <section className="container hero">
         <div className="hero-copy">
-          <p className="hero-kicker">AI Engineer · Developer</p>
-          <h1 className="hero-name" aria-label="Saqib Muhammad"><span className="name-line">Saqib</span><span className="name-line name-reveal">Muhammad</span></h1>
+          <div className="hero-name-panel">
+            <h1 className="hero-name" aria-label="Saqib Muhammad"><span className="name-line">Saqib</span><span className="name-line name-reveal">Muhammad</span></h1>
+          </div>
+          <div className="hero-specialties" aria-label="Roles">
+            <span>AI Engineer</span>
+            <span>Full Stack Developer</span>
+          </div>
         </div>
         <HeroPortrait photo="/portrait-cutout.png" name={p.name} />
         <div className="hero-copy hero-intro-copy">
@@ -40,6 +45,6 @@ export default async function Home() {
     </div>
     {p.sections.map((section) => section === "expertise" ? <Expertise key={section} profile={p} /> : section === "projects" ? <SelectedProjects key={section} projects={projects} /> : section === "about" ? <AboutSnippet key={section} profile={p} /> : section === "certifications" ? <Certifications key={section} certificates={certificates} /> : <Experience key={section} profile={p} />)}
     <ContactCTA />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: p.name, url: siteUrl(), image: siteUrl() + p.photo, jobTitle: p.title, sameAs: p.socials.map((s) => s.url), knowsAbout: p.expertise.map((e) => e.title) }).replace(/</g, "\\u003c") }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: p.name, url: siteUrl(), image: siteUrl() + p.photo, jobTitle: p.title, sameAs: p.socials.map((s) => s.url), knowsAbout: p.expertise.map((e) => e.title) }).replace(/</g, "\u003c") }} />
   </>;
 }
