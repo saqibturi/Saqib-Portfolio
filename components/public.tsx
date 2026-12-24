@@ -54,7 +54,7 @@ export function ContactCTA() {
   return (
     <section className="container section contact-cta" data-reveal>
       <div>
-        <p className="eyebrow">Contact</p>
+        <p className="eyebrow">LET’S BUILD SOMETHING USEFUL</p>
         <h2>
           Have an idea?
           <br />
@@ -77,7 +77,7 @@ export function Expertise({ profile: p }: { profile: Profile }) {
     >
       <div className="section-heading">
         <div>
-          <p className="eyebrow">What I work on</p>
+          <p className="eyebrow">01 / WHAT I BRING</p>
           <h2>
             A toolkit for
             <br />
@@ -152,7 +152,7 @@ export function SelectedProjects({ projects }: { projects: Project[] }) {
     <section id="work" className="container section" data-reveal>
       <div className="section-heading">
         <div>
-          <p className="eyebrow">Selected work</p>
+          <p className="eyebrow">02 / SELECTED WORK</p>
           <h2>
             Ideas into <span className="muted">practice.</span>
           </h2>
@@ -194,7 +194,7 @@ export function AboutSnippet({ profile: p }: { profile: Profile }) {
   return (
     <section className="container section about-split" data-reveal>
       <div>
-        <p className="eyebrow">About</p>
+        <p className="eyebrow">03 / A LITTLE ABOUT ME</p>
         <h2>
           Technology meets
           <br />
@@ -219,7 +219,7 @@ export function Experience({ profile: p }: { profile: Profile }) {
   return (
     <section className="container section journey" data-reveal>
       <div>
-        <p className="eyebrow">Experience and education</p>
+        <p className="eyebrow">04 / THE JOURNEY SO FAR</p>
         <h2>
           Always <span className="muted">learning.</span>
         </h2>
@@ -230,7 +230,7 @@ export function Experience({ profile: p }: { profile: Profile }) {
             <div className="timeline-meta">
               <span>{e.period}</span>
               <span>
-                {i < p.experience.length ? "Experience" : "Education"}
+                {i < p.experience.length ? "EXPERIENCE" : "EDUCATION"}
               </span>
             </div>
             <h3>{e.title}</h3>
