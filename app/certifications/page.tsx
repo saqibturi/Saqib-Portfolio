@@ -11,7 +11,7 @@ export default async function Certificates() {
   return (
     <>
       <section className="container page-section">
-        <p className="eyebrow">Learning and credentials</p>
+        <p className="eyebrow">LEARNING & CREDENTIALS</p>
         <h1>
           Never stop
           <br />
