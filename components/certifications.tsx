@@ -92,7 +92,7 @@ export function Certifications({
     <section id="certifications" className="container section" data-reveal>
       <div className="section-heading">
         <div>
-          <p className="eyebrow">05 / LEARNING & CREDENTIALS</p>
+          <p className="eyebrow">Learning and credentials</p>
           <h2>
             Knowledge worth
             <br />
