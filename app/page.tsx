@@ -13,25 +13,19 @@ export default async function Home() {
     <div className="hero-stage">
       <section className="container hero">
         <div className="hero-copy">
-          <p className="hero-kicker">AI · WEB · ECOMMERCE</p>
-          <h1 className="hero-name">{p.name}</h1>
-          <p className="hero-role">{p.title}</p>
-          <p className="hero-description">{p.intro}</p>
+          <p className="hero-kicker">AI Engineer · Developer</p>
+          <h1 className="hero-name" aria-label="Saqib Muhammad"><span className="name-line">Saqib</span><span className="name-line name-reveal">Muhammad</span></h1>
+        </div>
+        <HeroPortrait photo="/portrait-cutout.png" name={p.name} />
+        <div className="hero-copy hero-intro-copy">
+          <p className="hero-kicker">A little about me</p>
+          <h2 className="hero-intro-title">Building useful things with AI and code</h2>
+          <p className="hero-description">I’m Saqib, an AI Engineer and developer. I enjoy building websites, applications, and chatbots, exploring machine learning, and working on digital products. I also have experience in e-commerce and Shopify development.</p>
           <div className="actions">
             <Link className="button" href="/projects">Explore my work <ArrowUpRight size={19} /></Link>
             <Link className="button secondary" href="/contact">Get in touch <ArrowRight size={19} /></Link>
           </div>
-          {p.resume && <a className="text-link resume" href={p.resume} download>Download résumé <Download size={16} /></a>}
         </div>
-        <HeroPortrait photo={p.photo} name={p.name} />
-        <aside className="hero-facts" aria-label="Saqib’s professional background">
-          <p className="hero-facts-heading">At a glance</p>
-          <div className="hero-fact"><strong>02<span>+</span></strong><p>Years of hands-on ecommerce experience</p></div>
-          <div className="hero-fact"><strong>AI</strong><p>Bachelor’s degree in progress</p></div>
-          <div className="hero-fact"><strong>01</strong><p>Internship completed at Rhombix Technologies</p></div>
-          <div className="hero-fact hero-fact-location"><strong><ArrowUpRight size={19} aria-hidden="true" /></strong><p>{p.location}</p></div>
-          <Link className="hero-facts-link" href="/projects">View selected work <ArrowUpRight size={18} /></Link>
-        </aside>
       </section>
     </div>
     <div className="skills-strip">
@@ -46,6 +40,6 @@ export default async function Home() {
     </div>
     {p.sections.map((section) => section === "expertise" ? <Expertise key={section} profile={p} /> : section === "projects" ? <SelectedProjects key={section} projects={projects} /> : section === "about" ? <AboutSnippet key={section} profile={p} /> : section === "certifications" ? <Certifications key={section} certificates={certificates} /> : <Experience key={section} profile={p} />)}
     <ContactCTA />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: p.name, url: siteUrl(), image: siteUrl() + p.photo, jobTitle: p.title, sameAs: p.socials.map((s) => s.url), knowsAbout: p.expertise.map((e) => e.title) }).replace(/</g, "\u003c") }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: p.name, url: siteUrl(), image: siteUrl() + p.photo, jobTitle: p.title, sameAs: p.socials.map((s) => s.url), knowsAbout: p.expertise.map((e) => e.title) }).replace(/</g, "\\u003c") }} />
   </>;
 }
