@@ -89,33 +89,14 @@ export default async function Home() {
           <ArrowUpRight size={24} />
         </a>
       </section>
-      <div className="skills-strip">
-        <p className="stack-caption">THE TOOLS BEHIND THE IDEAS</p>
-        <div className="skills-marquee" aria-label="Technologies and tools">
-          <div className="skills-track">
-            {[0, 1].map((copy) => (
-              <div className="skills-group" key={copy} aria-hidden={copy === 1 ? "true" : undefined}>
-                {[
-                  { name: "Python", logo: "python/python-original.svg" },
-                  { name: "Machine Learning", logo: "tensorflow/tensorflow-original.svg" },
-                  { name: "React", logo: "react/react-original.svg" },
-                  { name: "JavaScript", logo: "javascript/javascript-original.svg" },
-                  { name: "HTML5", logo: "html5/html5-original.svg" },
-                  { name: "CSS3", logo: "css3/css3-original.svg" },
-                  { name: "Web Development", logo: "vscode/vscode-original.svg" },
-                  { name: "Shopify", logo: "shopify/shopify-original.svg" },
-                  { name: "C++", logo: "cplusplus/cplusplus-original.svg" },
-                ].map((skill) => (
-                  <span className="skill-item" key={skill.name}>
-                    <img src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${skill.logo}`} alt="" loading="lazy" />
-                    <span>{skill.name}</span>
-                  </span>
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
+      <section className="container tools-list" aria-label="Tools and technologies">
+        <p className="eyebrow">Tools I use</p>
+        <ul>
+          {["Python", "Machine learning", "React", "JavaScript", "HTML & CSS", "Shopify", "C++"].map((skill) => (
+            <li key={skill}>{skill}</li>
+          ))}
+        </ul>
+      </section>
       {p.sections.map((section) =>
         section === "expertise" ? (
           <Expertise key={section} profile={p} />
