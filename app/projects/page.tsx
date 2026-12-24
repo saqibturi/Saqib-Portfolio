@@ -9,7 +9,7 @@ export default async function Projects() {
   return (
     <>
       <section className="container page-section">
-        <p className="eyebrow">Selected projects</p>
+        <p className="eyebrow">THE WORK</p>
         <h1>
           Built with <span className="headline-accent">purpose.</span>
         </h1>
