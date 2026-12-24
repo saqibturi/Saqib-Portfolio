@@ -1,7 +1,6 @@
 "use client";
 import Image from "next/image";
 import { useRef } from "react";
-import { BrainCircuit, Code2 } from "lucide-react";
 export function HeroPortrait({ photo, name }: { photo: string; name: string }) {
   const ref = useRef<HTMLDivElement>(null);
   return (
@@ -29,7 +28,6 @@ export function HeroPortrait({ photo, name }: { photo: string; name: string }) {
         ref.current?.style.setProperty("--ry", "0deg");
       }}
     >
-      <div className="portrait-outline" aria-hidden="true" />
       <div className="portrait-frame">
         <Image
           src={photo || "/portrait.webp"}
@@ -40,22 +38,11 @@ export function HeroPortrait({ photo, name }: { photo: string; name: string }) {
           sizes="(max-width: 760px) 90vw, 40vw"
         />
       </div>
-      <div className="floating-skill skill-ai">
-        <span className="skill-icon">
-          <BrainCircuit size={21} />
-        </span>
-        <div>
-          <strong>AI & Machine Learning</strong>
-        </div>
-      </div>
-      <div className="floating-skill skill-web">
-        <span className="skill-icon">
-          <Code2 size={21} />
-        </span>
-        <div>
-          <strong>Web & Shopify</strong>
-        </div>
+      <div className="portrait-caption">
+        <span>{name}</span>
+        <span>AI, web and ecommerce</span>
       </div>
     </div>
   );
 }
+
